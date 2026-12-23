@@ -1,1 +1,5 @@
-# gosrasstrel-phuket
+# Госрасстрел Пхукет
+
+Шуточный сайт по мотивам мема. Сатира, не государственный сервис.
+
+https://virrun.github.io/gosrasstrel-phuket/
