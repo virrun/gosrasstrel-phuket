@@ -2,4 +2,4 @@
 
 Шуточный сайт по мотивам мема. Сатира, не государственный сервис.
 
-https://gosrasstrel-phuket.web.app/
+https://virrun.github.io/gosrasstrel-phuket/
